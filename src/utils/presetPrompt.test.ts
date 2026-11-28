@@ -126,6 +126,22 @@ describe('presetPrompt', () => {
 		});
 	});
 
+	it.each(['pax', 'code-puppy'] as const)(
+		'sends the prompt via stdin for %s presets',
+		strategy => {
+			expect(
+				preparePresetLaunch(
+					{command: strategy, args: [], detectionStrategy: strategy},
+					'fix the failing tests',
+				),
+			).toEqual({
+				args: [],
+				method: 'stdin',
+				stdinPayload: 'fix the failing tests\r',
+			});
+		},
+	);
+
 	describe('describePromptInjection', () => {
 		it('describes final-arg for claude', () => {
 			expect(
@@ -206,6 +222,15 @@ describe('presetPrompt', () => {
 					detectionStrategy: 'mcode',
 				}),
 			).toContain('final command argument');
+		});
+
+		it('describes stdin for Pax', () => {
+			expect(
+				describePromptInjection({
+					command: 'pax',
+					detectionStrategy: 'pax',
+				}),
+			).toContain('standard input');
 		});
 	});
 
