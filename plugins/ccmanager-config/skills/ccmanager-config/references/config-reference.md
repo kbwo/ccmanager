@@ -97,10 +97,14 @@ auto-approval — is read with the wrong patterns and will be wrong.
 | Kimi CLI | `kimi` | `kimi` |
 | MiniMax Code | `mcode` | `mcode` |
 | Grok Build | `grok` | `grok` |
-| Pax | `pax` | `pax` |
+| Pax | `pydantic-ai-pax` | `pax` |
 | Code Puppy | `code-puppy` (or `pup`) | `code-puppy` |
 
 A wrapper script around one of these takes the strategy of the CLI it wraps.
+
+Pax installs both `pax` and `pydantic-ai-pax`. Use `pydantic-ai-pax`: `pax` is
+also the POSIX archive utility (`/bin/pax` on macOS), which can be found first
+on `PATH`.
 
 ### Claude Code teammate mode
 

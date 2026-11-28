@@ -56,7 +56,7 @@ const DEFAULT_COMMANDS: Record<StateDetectionStrategy, string> = {
 	kimi: 'kimi',
 	mcode: 'mcode',
 	grok: 'grok',
-	pax: 'pax',
+	pax: 'pydantic-ai-pax',
 	'code-puppy': 'code-puppy',
 };
 

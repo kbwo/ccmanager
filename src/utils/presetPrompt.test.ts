@@ -126,12 +126,15 @@ describe('presetPrompt', () => {
 		});
 	});
 
-	it.each(['pax', 'code-puppy'] as const)(
+	it.each([
+		['pydantic-ai-pax', 'pax'],
+		['code-puppy', 'code-puppy'],
+	] as const)(
 		'sends the prompt via stdin for %s presets',
-		strategy => {
+		(command, strategy) => {
 			expect(
 				preparePresetLaunch(
-					{command: strategy, args: [], detectionStrategy: strategy},
+					{command, args: [], detectionStrategy: strategy},
 					'fix the failing tests',
 				),
 			).toEqual({
@@ -227,7 +230,7 @@ describe('presetPrompt', () => {
 		it('describes stdin for Pax', () => {
 			expect(
 				describePromptInjection({
-					command: 'pax',
+					command: 'pydantic-ai-pax',
 					detectionStrategy: 'pax',
 				}),
 			).toContain('standard input');

@@ -23,7 +23,8 @@ const TRUST_QUESTION = 'Trust this folder?';
 
 /**
  * State detector for Pax, also used for Code Puppy, a distribution of Pax.
- * Command: pax (Code Puppy: code-puppy, pup)
+ * Command: pydantic-ai-pax (Code Puppy: code-puppy, pup). Not the plain `pax`
+ * name, which is also the POSIX archive utility on many systems.
  * Source: https://github.com/pydantic/pydantic-ai/tree/main/src/pydantic_ai_pax
  */
 export class PaxStateDetector extends BaseStateDetector {

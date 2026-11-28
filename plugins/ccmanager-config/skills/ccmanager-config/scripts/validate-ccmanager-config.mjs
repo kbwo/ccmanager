@@ -164,7 +164,7 @@ const STRATEGY_BY_COMMAND = {
 	kimi: 'kimi',
 	mcode: 'mcode',
 	grok: 'grok',
-	pax: 'pax',
+	'pydantic-ai-pax': 'pax',
 	'code-puppy': 'code-puppy',
 	pup: 'code-puppy',
 };
@@ -214,6 +214,15 @@ function lintCommandPresets(config) {
 			warn(
 				`${path}.detectionStrategy`,
 				`command "${preset.command}" reports its state differently from "${actual}". Set "detectionStrategy": "${expected}" or session status will be wrong.`,
+			);
+		}
+
+		// `pax` is also the POSIX archive utility (/bin/pax on macOS), which
+		// can come first on PATH; Pax installs `pydantic-ai-pax` as well.
+		if (basename(preset.command ?? '') === 'pax' && actual === 'pax') {
+			warn(
+				`${path}.command`,
+				'"pax" can resolve to the POSIX archive utility instead of Pax. Use "pydantic-ai-pax", the same program under an unambiguous name.',
 			);
 		}
 	});
