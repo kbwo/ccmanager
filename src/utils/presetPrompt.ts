@@ -50,6 +50,8 @@ export const getPromptInjectionMethod = (
 		return 'final-arg';
 	}
 
+	// pax and code-puppy take no prompt argument (`-p` runs headless), so they
+	// get the prompt typed into their input box.
 	return 'stdin';
 };
 

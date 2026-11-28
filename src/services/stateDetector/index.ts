@@ -10,6 +10,7 @@ import {OpenCodeStateDetector} from './opencode.js';
 import {KimiStateDetector} from './kimi.js';
 import {MCodeStateDetector} from './mcode.js';
 import {GrokStateDetector} from './grok.js';
+import {PaxStateDetector} from './pax.js';
 
 export function createStateDetector(
 	strategy: StateDetectionStrategy = 'claude',
@@ -35,6 +36,10 @@ export function createStateDetector(
 			return new MCodeStateDetector();
 		case 'grok':
 			return new GrokStateDetector();
+		// Code Puppy is a distribution of Pax and runs the same terminal UI.
+		case 'pax':
+		case 'code-puppy':
+			return new PaxStateDetector();
 		default:
 			return new ClaudeStateDetector();
 	}

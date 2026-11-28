@@ -126,6 +126,25 @@ describe('presetPrompt', () => {
 		});
 	});
 
+	it.each([
+		['pydantic-ai-pax', 'pax'],
+		['code-puppy', 'code-puppy'],
+	] as const)(
+		'sends the prompt via stdin for %s presets',
+		(command, strategy) => {
+			expect(
+				preparePresetLaunch(
+					{command, args: [], detectionStrategy: strategy},
+					'fix the failing tests',
+				),
+			).toEqual({
+				args: [],
+				method: 'stdin',
+				stdinPayload: 'fix the failing tests\r',
+			});
+		},
+	);
+
 	describe('describePromptInjection', () => {
 		it('describes final-arg for claude', () => {
 			expect(
@@ -206,6 +225,15 @@ describe('presetPrompt', () => {
 					detectionStrategy: 'mcode',
 				}),
 			).toContain('final command argument');
+		});
+
+		it('describes stdin for Pax', () => {
+			expect(
+				describePromptInjection({
+					command: 'pydantic-ai-pax',
+					detectionStrategy: 'pax',
+				}),
+			).toContain('standard input');
 		});
 	});
 

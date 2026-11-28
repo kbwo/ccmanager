@@ -152,6 +152,8 @@ CCManager supports multiple AI coding assistants with tailored state detection f
 | Kimi CLI | `kimi` | [kimi-cli.com](https://www.kimi-cli.com/en/) |
 | MiniMax Code (MCode) | `mcode` | [npmjs.com/package/@minimax-ai/code](https://www.npmjs.com/package/@minimax-ai/code) |
 | Grok Build | `grok` | [github.com/xai-org/grok-build](https://github.com/xai-org/grok-build) |
+| Pax | `pydantic-ai-pax` | [pypi.org/project/pydantic-ai-pax](https://pypi.org/project/pydantic-ai-pax/) |
+| Code Puppy | `code-puppy` | [github.com/mpfaffenberger/code_puppy](https://github.com/mpfaffenberger/code_puppy) |
 
 Each assistant has its own state detection strategy to properly track:
 - **Idle**: Ready for new input

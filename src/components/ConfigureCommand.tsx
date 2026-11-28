@@ -34,6 +34,8 @@ const createStrategyItems = (): {
 		kimi: {label: 'Kimi', value: 'kimi'},
 		mcode: {label: 'MiniMax Code', value: 'mcode'},
 		grok: {label: 'Grok Build', value: 'grok'},
+		pax: {label: 'Pax', value: 'pax'},
+		'code-puppy': {label: 'Code Puppy', value: 'code-puppy'},
 	};
 
 	return Object.values(strategies);
@@ -54,6 +56,8 @@ const DEFAULT_COMMANDS: Record<StateDetectionStrategy, string> = {
 	kimi: 'kimi',
 	mcode: 'mcode',
 	grok: 'grok',
+	pax: 'pydantic-ai-pax',
+	'code-puppy': 'code-puppy',
 };
 
 interface ConfigureCommandProps {
@@ -85,6 +89,10 @@ const formatDetectionStrategy = (strategy: string | undefined): string => {
 			return 'MiniMax Code';
 		case 'grok':
 			return 'Grok Build';
+		case 'pax':
+			return 'Pax';
+		case 'code-puppy':
+			return 'Code Puppy';
 		default:
 			return 'Claude';
 	}
