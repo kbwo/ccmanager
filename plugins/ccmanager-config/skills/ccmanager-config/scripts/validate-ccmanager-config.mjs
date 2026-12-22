@@ -164,6 +164,7 @@ const STRATEGY_BY_COMMAND = {
 	kimi: 'kimi',
 	mcode: 'mcode',
 	grok: 'grok',
+	rovo: 'rovo',
 };
 
 function lintCommandPresets(config) {

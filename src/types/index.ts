@@ -22,7 +22,8 @@ export type StateDetectionStrategy =
 	| 'opencode'
 	| 'kimi'
 	| 'mcode'
-	| 'grok';
+	| 'grok'
+	| 'rovo';
 
 export interface Worktree {
 	path: string;

@@ -126,6 +126,19 @@ describe('presetPrompt', () => {
 		});
 	});
 
+	it('keeps Rovo CLI interactive by sending the prompt via stdin', () => {
+		expect(
+			preparePresetLaunch(
+				{command: 'rovo', args: [], detectionStrategy: 'rovo'},
+				'explain the tests',
+			),
+		).toEqual({
+			args: [],
+			method: 'stdin',
+			stdinPayload: 'explain the tests\r',
+		});
+	});
+
 	describe('describePromptInjection', () => {
 		it('describes final-arg for claude', () => {
 			expect(
