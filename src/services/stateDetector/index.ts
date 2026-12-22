@@ -10,6 +10,7 @@ import {OpenCodeStateDetector} from './opencode.js';
 import {KimiStateDetector} from './kimi.js';
 import {MCodeStateDetector} from './mcode.js';
 import {GrokStateDetector} from './grok.js';
+import {RovoStateDetector} from './rovo.js';
 
 export function createStateDetector(
 	strategy: StateDetectionStrategy = 'claude',
@@ -35,6 +36,8 @@ export function createStateDetector(
 			return new MCodeStateDetector();
 		case 'grok':
 			return new GrokStateDetector();
+		case 'rovo':
+			return new RovoStateDetector();
 		default:
 			return new ClaudeStateDetector();
 	}
