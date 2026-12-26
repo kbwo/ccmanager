@@ -37,11 +37,11 @@
         "vitest": "^4.0.16",
       },
       "optionalDependencies": {
-        "@kodaikabasawa/ccmanager-darwin-arm64": "4.4.10",
-        "@kodaikabasawa/ccmanager-darwin-x64": "4.4.10",
-        "@kodaikabasawa/ccmanager-linux-arm64": "4.4.10",
-        "@kodaikabasawa/ccmanager-linux-x64": "4.4.10",
-        "@kodaikabasawa/ccmanager-win32-x64": "4.4.10",
+        "@kodaikabasawa/ccmanager-darwin-arm64": "4.4.11",
+        "@kodaikabasawa/ccmanager-darwin-x64": "4.4.11",
+        "@kodaikabasawa/ccmanager-linux-arm64": "4.4.11",
+        "@kodaikabasawa/ccmanager-linux-x64": "4.4.11",
+        "@kodaikabasawa/ccmanager-win32-x64": "4.4.11",
       },
     },
   },
@@ -81,15 +81,15 @@
 
     "@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.6.0", "", {}, "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw=="],
 
-    "@kodaikabasawa/ccmanager-darwin-arm64": ["@kodaikabasawa/ccmanager-darwin-arm64@4.4.10", "", { "os": "darwin", "cpu": "arm64" }, "sha512-R75aNWBqvAThantLo1R1YHQP9KUTOmhgN5nkNxuu0Ki2jkjyjTqOKK6qyTNZJBB2bSlPy1vDK2uWqlSD8CDQlQ=="],
+    "@kodaikabasawa/ccmanager-darwin-arm64": ["@kodaikabasawa/ccmanager-darwin-arm64@4.4.11", "", { "os": "darwin", "cpu": "arm64" }, "sha512-lfLL4NMPMvcrZ8cE0ee9jpBslo26r7npc/QZPJe00162nzUfXKGoCUfP7TYjgx8mrO7Pnv16Hmw0Mpmps81j9A=="],
 
-    "@kodaikabasawa/ccmanager-darwin-x64": ["@kodaikabasawa/ccmanager-darwin-x64@4.4.10", "", { "os": "darwin", "cpu": "x64" }, "sha512-Y94SXz4AaoN0FpVslCEy6JgehYlo5CTJnEvRGgy+MSOHpB12I3SqgtACxnHBEy9Rf1O9pTuRuRFE4HnsvyrZNw=="],
+    "@kodaikabasawa/ccmanager-darwin-x64": ["@kodaikabasawa/ccmanager-darwin-x64@4.4.11", "", { "os": "darwin", "cpu": "x64" }, "sha512-7baZUVFjreGLigDJ/Op/0+O6PQIYq47CIWWkORMgF+K2ejUwaR1xnObmG3M/zM+jDBVr62a5tEjEepCe6SRkpQ=="],
 
-    "@kodaikabasawa/ccmanager-linux-arm64": ["@kodaikabasawa/ccmanager-linux-arm64@4.4.10", "", { "os": "linux", "cpu": "arm64" }, "sha512-LFX+6cSuXQ04hDwzbYfvTUuM1vy2GOYV2o8an5erD9Fw45TL5nB/a69zhWTabh17ZMr5djCQPvG41udnWPAYtQ=="],
+    "@kodaikabasawa/ccmanager-linux-arm64": ["@kodaikabasawa/ccmanager-linux-arm64@4.4.11", "", { "os": "linux", "cpu": "arm64" }, "sha512-nk32y3jWlbBIRLsYQd7EXNm0/AmyMdgvWjRtuHxo/XALV53H+ne+Op/C+1ejG2BKsSx+iHr57Fencz+3E8lfxg=="],
 
-    "@kodaikabasawa/ccmanager-linux-x64": ["@kodaikabasawa/ccmanager-linux-x64@4.4.10", "", { "os": "linux", "cpu": "x64" }, "sha512-PJ+Ufdo+4Mf41wFrpkVafDqLFgurZeRNVPkXUeLAxANYQ44IJQv0L9n4Dp0q2rUn5nODrIVX/THWwyZrh5/PRQ=="],
+    "@kodaikabasawa/ccmanager-linux-x64": ["@kodaikabasawa/ccmanager-linux-x64@4.4.11", "", { "os": "linux", "cpu": "x64" }, "sha512-gcQsLYmdDFEyJY0RJ44RkqyOgBlAYO0xgceguLTJ6B+jPj3layYP18gwmgmh+q/5JkEm/Q3MEUausuz2OtNI5Q=="],
 
-    "@kodaikabasawa/ccmanager-win32-x64": ["@kodaikabasawa/ccmanager-win32-x64@4.4.10", "", { "os": "win32", "cpu": "x64" }, "sha512-wPEkHzn3yvcU92yUR6oFksdyE9paDOWb06qw76S10LbUll2oY38Ol2s06OQ4ci33FzP4F6/hfqYIuQ5O80034Q=="],
+    "@kodaikabasawa/ccmanager-win32-x64": ["@kodaikabasawa/ccmanager-win32-x64@4.4.11", "", { "os": "win32", "cpu": "x64" }, "sha512-QVyMGeEobySakGj8NX5AF2ny9jBREahVA1RaIQ9EcmQ1MznNfwAaU/ySnw8D1aPXdZ7QwMrCGXB182g+7zjilg=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.153.0", "", {}, "sha512-jSNrRIyvPVLL5E1z/tS5zLAprosGz/FuI1PWwEOz59j3E4TTTzSpqKb/RDGqJhhW0QHYISGXxq582wGx6T11Tw=="],
 
@@ -595,7 +595,7 @@
 
     "prelude-ls": ["prelude-ls@1.2.1", "", {}, "sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g=="],
 
-    "prettier": ["prettier@3.9.9", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-Z/CJHIkdujO/OtN7nXUii0Rf3VT5SRuhjBA82Xvu2XhBUgX3nhP67T0LHceBdQLex7OOFGTox+Q5Yg8Jk2Qivg=="],
+    "prettier": ["prettier@3.10.3", "", { "bin": { "prettier": "bin/prettier.cjs" } }, "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA=="],
 
     "prettier-linter-helpers": ["prettier-linter-helpers@1.0.1", "", { "dependencies": { "fast-diff": "^1.1.2" } }, "sha512-SxToR7P8Y2lWmv/kTzVLC1t/GDI2WGjMwNhLLE9qtH8Q13C+aEmuRlzDst4Up4s0Wc8sF2M+J57iB3cMLqftfg=="],
 
