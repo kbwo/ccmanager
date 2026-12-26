@@ -37,11 +37,11 @@
         "vitest": "^4.0.16",
       },
       "optionalDependencies": {
-        "@kodaikabasawa/ccmanager-darwin-arm64": "4.4.10",
-        "@kodaikabasawa/ccmanager-darwin-x64": "4.4.10",
-        "@kodaikabasawa/ccmanager-linux-arm64": "4.4.10",
-        "@kodaikabasawa/ccmanager-linux-x64": "4.4.10",
-        "@kodaikabasawa/ccmanager-win32-x64": "4.4.10",
+        "@kodaikabasawa/ccmanager-darwin-arm64": "4.4.11",
+        "@kodaikabasawa/ccmanager-darwin-x64": "4.4.11",
+        "@kodaikabasawa/ccmanager-linux-arm64": "4.4.11",
+        "@kodaikabasawa/ccmanager-linux-x64": "4.4.11",
+        "@kodaikabasawa/ccmanager-win32-x64": "4.4.11",
       },
     },
   },
@@ -81,15 +81,15 @@
 
     "@jridgewell/sourcemap-codec": ["@jridgewell/sourcemap-codec@1.6.0", "", {}, "sha512-T7jf+5zgsZHwNJ4lvQ7/aezbyk0nNX+zJVWpmHA7VYsEx7a7qr5Rg5IbtJFqkgze5Y2sruq1RUY8Q837Od7iFw=="],
 
-    "@kodaikabasawa/ccmanager-darwin-arm64": ["@kodaikabasawa/ccmanager-darwin-arm64@4.4.10", "", { "os": "darwin", "cpu": "arm64" }, "sha512-R75aNWBqvAThantLo1R1YHQP9KUTOmhgN5nkNxuu0Ki2jkjyjTqOKK6qyTNZJBB2bSlPy1vDK2uWqlSD8CDQlQ=="],
+    "@kodaikabasawa/ccmanager-darwin-arm64": ["@kodaikabasawa/ccmanager-darwin-arm64@4.4.11", "", { "os": "darwin", "cpu": "arm64" }, "sha512-lfLL4NMPMvcrZ8cE0ee9jpBslo26r7npc/QZPJe00162nzUfXKGoCUfP7TYjgx8mrO7Pnv16Hmw0Mpmps81j9A=="],
 
-    "@kodaikabasawa/ccmanager-darwin-x64": ["@kodaikabasawa/ccmanager-darwin-x64@4.4.10", "", { "os": "darwin", "cpu": "x64" }, "sha512-Y94SXz4AaoN0FpVslCEy6JgehYlo5CTJnEvRGgy+MSOHpB12I3SqgtACxnHBEy9Rf1O9pTuRuRFE4HnsvyrZNw=="],
+    "@kodaikabasawa/ccmanager-darwin-x64": ["@kodaikabasawa/ccmanager-darwin-x64@4.4.11", "", { "os": "darwin", "cpu": "x64" }, "sha512-7baZUVFjreGLigDJ/Op/0+O6PQIYq47CIWWkORMgF+K2ejUwaR1xnObmG3M/zM+jDBVr62a5tEjEepCe6SRkpQ=="],
 
-    "@kodaikabasawa/ccmanager-linux-arm64": ["@kodaikabasawa/ccmanager-linux-arm64@4.4.10", "", { "os": "linux", "cpu": "arm64" }, "sha512-LFX+6cSuXQ04hDwzbYfvTUuM1vy2GOYV2o8an5erD9Fw45TL5nB/a69zhWTabh17ZMr5djCQPvG41udnWPAYtQ=="],
+    "@kodaikabasawa/ccmanager-linux-arm64": ["@kodaikabasawa/ccmanager-linux-arm64@4.4.11", "", { "os": "linux", "cpu": "arm64" }, "sha512-nk32y3jWlbBIRLsYQd7EXNm0/AmyMdgvWjRtuHxo/XALV53H+ne+Op/C+1ejG2BKsSx+iHr57Fencz+3E8lfxg=="],
 
-    "@kodaikabasawa/ccmanager-linux-x64": ["@kodaikabasawa/ccmanager-linux-x64@4.4.10", "", { "os": "linux", "cpu": "x64" }, "sha512-PJ+Ufdo+4Mf41wFrpkVafDqLFgurZeRNVPkXUeLAxANYQ44IJQv0L9n4Dp0q2rUn5nODrIVX/THWwyZrh5/PRQ=="],
+    "@kodaikabasawa/ccmanager-linux-x64": ["@kodaikabasawa/ccmanager-linux-x64@4.4.11", "", { "os": "linux", "cpu": "x64" }, "sha512-gcQsLYmdDFEyJY0RJ44RkqyOgBlAYO0xgceguLTJ6B+jPj3layYP18gwmgmh+q/5JkEm/Q3MEUausuz2OtNI5Q=="],
 
-    "@kodaikabasawa/ccmanager-win32-x64": ["@kodaikabasawa/ccmanager-win32-x64@4.4.10", "", { "os": "win32", "cpu": "x64" }, "sha512-wPEkHzn3yvcU92yUR6oFksdyE9paDOWb06qw76S10LbUll2oY38Ol2s06OQ4ci33FzP4F6/hfqYIuQ5O80034Q=="],
+    "@kodaikabasawa/ccmanager-win32-x64": ["@kodaikabasawa/ccmanager-win32-x64@4.4.11", "", { "os": "win32", "cpu": "x64" }, "sha512-QVyMGeEobySakGj8NX5AF2ny9jBREahVA1RaIQ9EcmQ1MznNfwAaU/ySnw8D1aPXdZ7QwMrCGXB182g+7zjilg=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.153.0", "", {}, "sha512-jSNrRIyvPVLL5E1z/tS5zLAprosGz/FuI1PWwEOz59j3E4TTTzSpqKb/RDGqJhhW0QHYISGXxq582wGx6T11Tw=="],
 
@@ -315,7 +315,7 @@
 
     "eslint-config-prettier": ["eslint-config-prettier@10.1.8", "", { "peerDependencies": { "eslint": ">=7.0.0" }, "bin": { "eslint-config-prettier": "bin/cli.js" } }, "sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w=="],
 
-    "eslint-plugin-prettier": ["eslint-plugin-prettier@5.5.6", "", { "dependencies": { "prettier-linter-helpers": "^1.0.1", "synckit": "^0.11.13" }, "peerDependencies": { "@types/eslint": ">=8.0.0", "eslint": ">=8.0.0", "eslint-config-prettier": ">= 7.0.0 <10.0.0 || >=10.1.0", "prettier": ">=3.0.0" }, "optionalPeers": ["@types/eslint", "eslint-config-prettier"] }, "sha512-ifetmTcxWfz+4qRW3pH/ujdTq2jQIj59AxJMIN26K5avYgU8dxycUETQonWiW+wPrYXA0j3Try0l1CnwVQtDqQ=="],
+    "eslint-plugin-prettier": ["eslint-plugin-prettier@5.5.7", "", { "dependencies": { "prettier-linter-helpers": "^1.0.1", "synckit": "^0.12.3" }, "peerDependencies": { "@types/eslint": ">=8.0.0", "eslint": ">=8.0.0", "eslint-config-prettier": ">= 7.0.0 <10.0.0 || >=10.1.0", "prettier": ">=3.0.0" }, "optionalPeers": ["@types/eslint", "eslint-config-prettier"] }, "sha512-WjHyn3GrFd+ZR0rzsLiM4zJZ35PZMOE0SUIxzGmnWNG0126yNfJKJzObmmkYDwHJfGlkz3PSlzyG9ez/LJntwg=="],
 
     "eslint-plugin-react": ["eslint-plugin-react@7.37.5", "", { "dependencies": { "array-includes": "^3.1.8", "array.prototype.findlast": "^1.2.5", "array.prototype.flatmap": "^1.3.3", "array.prototype.tosorted": "^1.1.4", "doctrine": "^2.1.0", "es-iterator-helpers": "^1.2.1", "estraverse": "^5.3.0", "hasown": "^2.0.2", "jsx-ast-utils": "^2.4.1 || ^3.0.0", "minimatch": "^3.1.2", "object.entries": "^1.1.9", "object.fromentries": "^2.0.8", "object.values": "^1.2.1", "prop-types": "^15.8.1", "resolve": "^2.0.0-next.5", "semver": "^6.3.1", "string.prototype.matchall": "^4.0.12", "string.prototype.repeat": "^1.0.0" }, "peerDependencies": { "eslint": "^3 || ^4 || ^5 || ^6 || ^7 || ^8 || ^9.7" } }, "sha512-Qteup0SqU15kdocexFNAJMvCJEfa2xUKNV4CC1xsVMrIIqEy3SQ/rqyxCWNzfrd3/ldy6HMlD2e0JDVpDg2qIA=="],
 
@@ -693,7 +693,7 @@
 
     "supports-preserve-symlinks-flag": ["supports-preserve-symlinks-flag@1.0.0", "", {}, "sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w=="],
 
-    "synckit": ["synckit@0.11.13", "", { "dependencies": { "@pkgr/core": "^0.3.6" } }, "sha512-eNRKgb3z66Yp3D2CixVujOUvXLFUTij/zVnV8KRyvFdQwpz7I5DS8UfRkTeLzb64u+dkzDSdelE24izu+zSSUg=="],
+    "synckit": ["synckit@0.12.5", "", { "dependencies": { "@pkgr/core": "^0.3.6" } }, "sha512-2OzFh+skG6WSFgMyTZQJk0POi7SBzsf4mCj3zPzxNrpMg/bDVg3d0bnq6w4P+UNg7WKbGufevjg9eqwcpRQphA=="],
 
     "tagged-tag": ["tagged-tag@1.0.0", "", {}, "sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng=="],
 
