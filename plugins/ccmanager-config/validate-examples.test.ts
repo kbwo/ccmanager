@@ -83,6 +83,24 @@ describe('ccmanager-config skill', () => {
 		});
 	}
 
+	it('accepts a Rovo CLI preset and flags a mismatched strategy', () => {
+		const preset = {id: 'rovo', name: 'Rovo CLI', command: 'rovo'};
+		const config = (detectionStrategy: string) =>
+			JSON.stringify({
+				commandPresets: {
+					defaultPresetId: preset.id,
+					presets: [{...preset, detectionStrategy}],
+				},
+			});
+
+		const {status, output} = runValidator(config('rovo'));
+		expect(status).toBe(0);
+		expect(output).not.toMatch(/WARN|ERROR/);
+		expect(runValidator(config('claude')).output).toMatch(
+			/detectionStrategy.*rovo/,
+		);
+	});
+
 	it('reports the silent failures CCManager itself hides', () => {
 		const {status, output} = runValidator(
 			JSON.stringify({

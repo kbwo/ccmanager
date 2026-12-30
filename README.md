@@ -152,6 +152,7 @@ CCManager supports multiple AI coding assistants with tailored state detection f
 | Kimi CLI | `kimi` | [kimi-cli.com](https://www.kimi-cli.com/en/) |
 | MiniMax Code (MCode) | `mcode` | [npmjs.com/package/@minimax-ai/code](https://www.npmjs.com/package/@minimax-ai/code) |
 | Grok Build | `grok` | [github.com/xai-org/grok-build](https://github.com/xai-org/grok-build) |
+| Rovo CLI | `rovo` | [Atlassian installation guide](https://community.atlassian.com/forums/discussion/3315222/introducing-rovo-cli-beta) |
 
 Each assistant has its own state detection strategy to properly track:
 - **Idle**: Ready for new input

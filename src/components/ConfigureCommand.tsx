@@ -34,6 +34,7 @@ const createStrategyItems = (): {
 		kimi: {label: 'Kimi', value: 'kimi'},
 		mcode: {label: 'MiniMax Code', value: 'mcode'},
 		grok: {label: 'Grok Build', value: 'grok'},
+		rovo: {label: 'Rovo CLI', value: 'rovo'},
 	};
 
 	return Object.values(strategies);
@@ -54,6 +55,7 @@ const DEFAULT_COMMANDS: Record<StateDetectionStrategy, string> = {
 	kimi: 'kimi',
 	mcode: 'mcode',
 	grok: 'grok',
+	rovo: 'rovo',
 };
 
 interface ConfigureCommandProps {
@@ -85,6 +87,8 @@ const formatDetectionStrategy = (strategy: string | undefined): string => {
 			return 'MiniMax Code';
 		case 'grok':
 			return 'Grok Build';
+		case 'rovo':
+			return 'Rovo CLI';
 		default:
 			return 'Claude';
 	}
