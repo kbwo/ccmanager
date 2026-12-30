@@ -16,6 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -90,10 +91,22 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-      - name: Commit and push version update
+      # main only accepts changes through a pull request, from this workflow too.
+      - name: Update the version on main through a pull request
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VERSION: ${{ steps.get_version.outputs.VERSION }}
         run: |
+          BRANCH="release/v$VERSION"
+          TITLE="chore: update version to $VERSION"
           git add package.json bun.lock npm/*/package.json
-          git commit -m "chore: update version to $VERSION"
-          git push origin HEAD:main
+          git commit -m "$TITLE"
+          git push --force origin "HEAD:refs/heads/$BRANCH"
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" \
+            --body "Created by the publish workflow after v$VERSION was published to npm."
+          # GitHub needs a moment to work out whether a new pull request can be merged.
+          for _ in 1 2 3 4 5; do
+            gh pr merge "$BRANCH" --squash --delete-branch && exit 0
+            sleep 5
+          done
+          exit 1
